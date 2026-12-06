@@ -1,0 +1,11 @@
+# Raw data — do not upload
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
